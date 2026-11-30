@@ -122,3 +122,45 @@ flowchart TD
 ## Project Status
 
 Technical implementation and functional testing completed.
+
+## Screenshots and Validation Evidence
+
+### 1. Active Directory Organizational Units
+Departmental OU hierarchy and centralized domain organization.
+
+![Organizational Units](screenshots/01-ad-organizational-units.png)
+
+### 2. Departmental Security Groups
+Security groups used to manage departmental access permissions.
+
+![Security Groups](screenshots/02-security-groups.png)
+
+### 3. Group Policy Management
+Custom Group Policy Objects linked to their respective organizational units.
+
+![Group Policy](screenshots/03-group-policy.png)
+
+### 4. Account Lockout Policy
+Verification of the domain account lockout threshold, duration, and observation window.
+
+![Account Lockout Policy](screenshots/04-account-lockout-policy.png)
+
+### 5. Departmental SMB Shares
+Command-line verification of all four departmental network shares.
+
+![SMB Shares](screenshots/05-smb-shares.png)
+
+### 6. NTFS Permissions
+Group-based access control with restricted departmental permissions.
+
+![NTFS Permissions](screenshots/06-ntfs-permissions.png)
+
+### 7. Automatic Network Drive Mapping
+Successful client-side verification of the Finance Z: drive.
+
+![Mapped Network Drive](screenshots/07-mapped-network-drive.png)
+
+### 8. Unauthorized Access Prevention
+Verification that a Finance employee cannot access the HR network share.
+
+![Access Denied](screenshots/08-access-denied.png)
